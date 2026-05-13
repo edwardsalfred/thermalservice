@@ -1,0 +1,825 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<meta name="robots" content="noindex, nofollow" />
+<title>Thermal Service | Pasadena HVAC Competitive Analysis</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=DM+Sans:opsz,wght@9..40,300;9..40,400;9..40,500;9..40,600;9..40,700&display=swap" rel="stylesheet">
+<style>
+:root{
+  --paper:#f6f4f0;
+  --paper-card:#fffefa;
+  --ink:#1c1815;
+  --muted:#6b5f55;
+  --hairline:rgba(28,24,21,0.12);
+  --terracotta:#c45d3e;
+  --steel:#0d2a35;
+  --copper:#d4862b;
+  --teal:#1b4d57;
+}
+*{box-sizing:border-box}
+html,body{margin:0;padding:0}
+body{
+  font-family:'DM Sans', sans-serif;
+  background:var(--paper);
+  color:var(--ink);
+  font-size:15px;
+  line-height:1.55;
+  -webkit-font-smoothing:antialiased;
+  position:relative;
+}
+body::before{
+  content:'';
+  position:fixed; inset:0;
+  pointer-events:none;
+  background-image:url("data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' width='200' height='200'><filter id='n'><feTurbulence type='fractalNoise' baseFrequency='0.85' numOctaves='2' stitchTiles='stitch'/><feColorMatrix values='0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0.045 0'/></filter><rect width='100%' height='100%' filter='url(%23n)'/></svg>");
+  opacity:.55;
+  z-index:1;
+  mix-blend-mode:multiply;
+}
+.wrap{
+  max-width:880px;
+  margin:0 auto;
+  padding:64px 56px 96px;
+  position:relative;
+  z-index:2;
+}
+
+/* Cover */
+.cover{
+  text-align:left;
+  padding-bottom:64px;
+  border-bottom:1px solid var(--hairline);
+  margin-bottom:64px;
+}
+.badge{
+  display:inline-block;
+  font-size:11px;
+  letter-spacing:0.22em;
+  text-transform:uppercase;
+  color:var(--terracotta);
+  border:1px solid var(--terracotta);
+  padding:6px 14px;
+  border-radius:99px;
+  font-weight:600;
+  margin-bottom:36px;
+}
+h1{
+  font-family:'Instrument Serif', serif;
+  font-weight:400;
+  font-size:68px;
+  line-height:1.02;
+  letter-spacing:-0.02em;
+  margin:0 0 24px;
+  color:var(--ink);
+}
+h1 em{font-style:italic; color:var(--terracotta)}
+.cover-meta{
+  display:flex;
+  gap:48px;
+  margin-top:48px;
+  font-size:13px;
+  flex-wrap:wrap;
+}
+.cover-meta div{display:flex; flex-direction:column; gap:4px}
+.cover-meta .label{font-size:10px; letter-spacing:0.2em; text-transform:uppercase; color:var(--muted)}
+.cover-meta .value{font-family:'Instrument Serif',serif; font-size:22px}
+
+/* Section */
+section{margin:72px 0}
+.eyebrow{
+  font-size:11px;
+  letter-spacing:0.22em;
+  text-transform:uppercase;
+  color:var(--terracotta);
+  font-weight:600;
+  margin-bottom:14px;
+}
+h2{
+  font-family:'Instrument Serif',serif;
+  font-weight:400;
+  font-size:42px;
+  line-height:1.1;
+  letter-spacing:-0.015em;
+  margin:0 0 20px;
+}
+h2 em{font-style:italic}
+.lede{
+  font-size:18px;
+  line-height:1.55;
+  color:var(--ink);
+  max-width:680px;
+  margin-bottom:24px;
+}
+p{color:var(--ink); margin:0 0 14px}
+.muted{color:var(--muted)}
+
+/* Phase numbering */
+.phase-num{
+  font-family:'Instrument Serif',serif;
+  font-size:90px;
+  line-height:1;
+  color:var(--terracotta);
+  opacity:0.18;
+  letter-spacing:-0.04em;
+  margin-bottom:-30px;
+}
+
+/* Card */
+.card{
+  background:var(--paper-card);
+  border-left:4px solid var(--terracotta);
+  padding:28px 32px;
+  margin:20px 0;
+  box-shadow:0 1px 3px rgba(28,24,21,0.04);
+  transition:box-shadow .2s ease;
+}
+.card:hover{box-shadow:0 8px 24px rgba(28,24,21,0.08)}
+.card h3{
+  font-family:'Instrument Serif',serif;
+  font-weight:400;
+  font-size:26px;
+  margin:0 0 4px;
+  letter-spacing:-0.01em;
+}
+.card .site-url{
+  display:inline-block;
+  margin:6px 0 14px;
+  font-size:12px;
+  letter-spacing:0.06em;
+}
+.card .site-url a{
+  color:var(--terracotta);
+  text-decoration:none;
+  border-bottom:1px solid var(--terracotta);
+  font-weight:500;
+}
+.card .site-url a:hover{opacity:.7}
+
+/* Score bars */
+.score-row{
+  display:grid;
+  grid-template-columns:130px 1fr 28px;
+  gap:10px;
+  align-items:center;
+  font-size:12px;
+  margin:4px 0;
+}
+.score-row .label{color:var(--muted); letter-spacing:0.04em}
+.score-row .bar{
+  height:6px;
+  background:rgba(28,24,21,0.08);
+  border-radius:99px;
+  overflow:hidden;
+}
+.score-row .bar-fill{
+  height:100%;
+  background:var(--terracotta);
+  border-radius:99px;
+}
+.score-row .num{font-variant-numeric:tabular-nums; text-align:right; font-weight:600}
+
+/* Swatches */
+.swatches{display:flex; gap:6px; margin:14px 0 10px; flex-wrap:wrap}
+.swatch{
+  width:34px;
+  height:34px;
+  border-radius:4px;
+  border:1px solid var(--hairline);
+  position:relative;
+}
+.swatch::after{
+  content:attr(data-hex);
+  position:absolute;
+  top:38px; left:50%;
+  transform:translateX(-50%);
+  font-size:9px;
+  color:var(--muted);
+  letter-spacing:0.04em;
+  white-space:nowrap;
+}
+.sw-block{padding-bottom:18px}
+
+/* Two-col list */
+.two-col{
+  display:grid;
+  grid-template-columns:1fr 1fr;
+  gap:8px 28px;
+  margin:14px 0 4px;
+  font-size:13px;
+}
+.two-col .col h4{
+  font-family:'DM Sans',sans-serif;
+  font-size:10px;
+  letter-spacing:0.2em;
+  text-transform:uppercase;
+  color:var(--muted);
+  margin:0 0 8px;
+  font-weight:600;
+}
+.two-col ul{margin:0; padding:0 0 0 16px}
+.two-col li{margin:0 0 4px}
+
+/* Tags */
+.tags{margin:14px 0 4px; display:flex; flex-wrap:wrap; gap:6px}
+.tag{
+  display:inline-block;
+  font-size:10.5px;
+  letter-spacing:0.1em;
+  text-transform:uppercase;
+  padding:5px 11px;
+  border-radius:99px;
+  background:rgba(196,93,62,0.1);
+  color:var(--terracotta);
+  font-weight:500;
+}
+
+/* Comparison table */
+.cmp-table{
+  width:100%;
+  border-collapse:collapse;
+  font-size:13px;
+  margin:20px 0;
+  background:var(--paper-card);
+}
+.cmp-table th, .cmp-table td{
+  padding:12px 14px;
+  text-align:left;
+  border-bottom:1px solid var(--hairline);
+}
+.cmp-table th{
+  font-family:'DM Sans',sans-serif;
+  font-size:10px;
+  letter-spacing:0.18em;
+  text-transform:uppercase;
+  color:var(--muted);
+  font-weight:600;
+  background:rgba(28,24,21,0.025);
+}
+.cmp-table td.score{font-variant-numeric:tabular-nums; font-weight:600}
+.cmp-table tr.winner td{background:rgba(196,93,62,0.06)}
+
+/* Patterns */
+.pattern{
+  display:flex;
+  gap:24px;
+  align-items:flex-start;
+  padding:24px 0;
+  border-bottom:1px solid var(--hairline);
+}
+.pattern:last-child{border-bottom:none}
+.pattern .num{
+  font-family:'Instrument Serif',serif;
+  font-size:54px;
+  line-height:1;
+  color:var(--terracotta);
+  flex:0 0 64px;
+  letter-spacing:-0.02em;
+}
+.pattern .body h4{
+  font-family:'Instrument Serif',serif;
+  font-size:24px;
+  font-weight:400;
+  margin:6px 0 8px;
+  letter-spacing:-0.01em;
+}
+
+/* Flow connector */
+.flow-connector{
+  width:1px;
+  height:48px;
+  margin:0 auto;
+  background:repeating-linear-gradient(to bottom, var(--terracotta) 0 4px, transparent 4px 10px);
+  opacity:0.4;
+}
+
+/* SEO table */
+.seo-table{
+  width:100%;
+  border-collapse:collapse;
+  font-size:13px;
+  background:var(--paper-card);
+}
+.seo-table th, .seo-table td{
+  padding:11px 14px;
+  border-bottom:1px solid var(--hairline);
+  text-align:left;
+}
+.seo-table th{
+  font-size:10px;
+  letter-spacing:0.18em;
+  text-transform:uppercase;
+  color:var(--muted);
+  font-weight:600;
+}
+.seo-table .open{color:var(--terracotta); font-weight:600}
+
+/* Direction blocks */
+.dir{
+  display:grid;
+  grid-template-columns:160px 1fr;
+  gap:24px;
+  padding:18px 0;
+  border-bottom:1px solid var(--hairline);
+}
+.dir:last-child{border:none}
+.dir h4{
+  font-family:'Instrument Serif',serif;
+  font-weight:400;
+  font-size:22px;
+  margin:0;
+  letter-spacing:-0.01em;
+}
+.dir p{margin:0; font-size:14px}
+
+/* Footer */
+.report-footer{
+  margin-top:96px;
+  padding-top:32px;
+  border-top:1px solid var(--hairline);
+  text-align:center;
+  font-size:11px;
+  letter-spacing:0.1em;
+  color:var(--muted);
+  text-transform:uppercase;
+}
+.report-footer .credit{
+  margin-top:20px;
+  padding-top:20px;
+  border-top:1px solid var(--hairline);
+  font-size:12px;
+  letter-spacing:0.08em;
+  text-transform:none;
+}
+.report-footer .credit a{
+  color:var(--terracotta);
+  font-weight:600;
+  border-bottom:1px solid var(--terracotta);
+  text-decoration:none;
+}
+
+@media (max-width:640px){
+  .wrap{padding:40px 22px 64px}
+  h1{font-size:46px}
+  h2{font-size:32px}
+  .cover-meta{gap:24px}
+  .phase-num{font-size:64px}
+  .two-col{grid-template-columns:1fr}
+  .pattern{flex-direction:column; gap:8px}
+  .pattern .num{flex:none; font-size:42px}
+  .dir{grid-template-columns:1fr; gap:6px}
+}
+
+@media print{
+  body{background:#fff}
+  body::before{display:none}
+  .wrap{padding:24px 24px 48px}
+  section{page-break-inside:avoid; margin:36px 0}
+  .card{page-break-inside:avoid; box-shadow:none; border:1px solid var(--hairline); border-left:4px solid var(--terracotta)}
+  h1{font-size:48px}
+}
+</style>
+</head>
+<body>
+
+<div class="wrap">
+
+  <header class="cover">
+    <span class="badge">Competitive Analysis</span>
+    <h1>How Pasadena's HVAC market really competes <em>and where Thermal Service wins.</em></h1>
+    <div class="cover-meta">
+      <div><span class="label">Prepared for</span><span class="value">Thermal Service</span></div>
+      <div><span class="label">Location</span><span class="value">Pasadena, TX</span></div>
+      <div><span class="label">Date</span><span class="value">May 2026</span></div>
+      <div><span class="label">Owner</span><span class="value">Ismael Vilchis</span></div>
+    </div>
+  </header>
+
+  <section>
+    <div class="eyebrow">Executive Summary</div>
+    <h2>The Pasadena HVAC market rewards <em>longevity, license, and named owners.</em></h2>
+    <p class="lede">Five established competitors dominate the local search results. Four of them are corporate or multi-trade brands. One is the family-owned shop most often confused with Thermal Service. None of them tell a 25-year owner-operator story, none of them are visually distinct, and none of them serve the 67% Hispanic majority in Spanish.</p>
+    <p>This report scores the top five against eight criteria, distills the five patterns every winning HVAC site in this market relies on, and translates those patterns into a recommended design direction. Thermal Service has two assets the field cannot copy: a perfect 5.0-star review record with multi-decade customer relationships, and a bilingual owner-operator at a fixed Preston Ave address. The site should be built around those facts.</p>
+  </section>
+
+  <div class="flow-connector"></div>
+
+  <section>
+    <div class="phase-num">01</div>
+    <div class="eyebrow">Competitor Profiles</div>
+    <h2>The top five sites, side by side.</h2>
+    <p class="muted">Scored 1–10 across eight criteria. Brand colors estimated from each site's hero and nav.</p>
+
+    <!-- Chill Brothers -->
+    <div class="card">
+      <h3>The Chill Brothers</h3>
+      <div class="site-url"><a href="https://thechillbrothers.com" target="_blank" rel="noopener">thechillbrothers.com</a></div>
+      <div class="sw-block">
+        <div class="swatches">
+          <div class="swatch" data-hex="#0BC4D6" style="background:#0BC4D6"></div>
+          <div class="swatch" data-hex="#003E5C" style="background:#003E5C"></div>
+          <div class="swatch" data-hex="#FFFFFF" style="background:#FFFFFF"></div>
+        </div>
+      </div>
+      <div class="two-col">
+        <div class="col">
+          <h4>Strengths</h4>
+          <ul>
+            <li>2,000+ reviews at 4.7★</li>
+            <li>0% APR for 36 months financing</li>
+            <li>Slick mobile-first design</li>
+            <li>Specific dollar offers ($69, $49, $29.99)</li>
+            <li>Houston Chronicle Best of the Best Finalist</li>
+          </ul>
+        </div>
+        <div class="col">
+          <h4>Weaknesses</h4>
+          <ul>
+            <li>Founded 2020, no real heritage</li>
+            <li>Reads venture-funded, not local</li>
+            <li>Pricing-led, no owner voice</li>
+            <li>4 cities, dilutes Pasadena focus</li>
+          </ul>
+        </div>
+      </div>
+      <div class="score-row"><span class="label">Search visibility</span><div class="bar"><div class="bar-fill" style="width:90%"></div></div><span class="num">9</span></div>
+      <div class="score-row"><span class="label">Review volume</span><div class="bar"><div class="bar-fill" style="width:90%"></div></div><span class="num">9</span></div>
+      <div class="score-row"><span class="label">Visual design</span><div class="bar"><div class="bar-fill" style="width:80%"></div></div><span class="num">8</span></div>
+      <div class="score-row"><span class="label">Mobile responsive</span><div class="bar"><div class="bar-fill" style="width:90%"></div></div><span class="num">9</span></div>
+      <div class="score-row"><span class="label">Content depth</span><div class="bar"><div class="bar-fill" style="width:90%"></div></div><span class="num">9</span></div>
+      <div class="score-row"><span class="label">Social proof</span><div class="bar"><div class="bar-fill" style="width:90%"></div></div><span class="num">9</span></div>
+      <div class="score-row"><span class="label">CTA strategy</span><div class="bar"><div class="bar-fill" style="width:90%"></div></div><span class="num">9</span></div>
+      <div class="score-row"><span class="label">Page speed</span><div class="bar"><div class="bar-fill" style="width:80%"></div></div><span class="num">8</span></div>
+      <div class="tags">
+        <span class="tag">70 / 80</span>
+        <span class="tag">Pricing-led</span>
+        <span class="tag">New brand</span>
+      </div>
+    </div>
+
+    <!-- Champion and Nash -->
+    <div class="card">
+      <h3>Champion and Nash HVAC</h3>
+      <div class="site-url"><a href="https://championandnash.com" target="_blank" rel="noopener">championandnash.com</a></div>
+      <div class="sw-block">
+        <div class="swatches">
+          <div class="swatch" data-hex="#1B3A8C" style="background:#1B3A8C"></div>
+          <div class="swatch" data-hex="#D94B2A" style="background:#D94B2A"></div>
+          <div class="swatch" data-hex="#F5F5F5" style="background:#F5F5F5"></div>
+        </div>
+      </div>
+      <div class="two-col">
+        <div class="col">
+          <h4>Strengths</h4>
+          <ul>
+            <li>40+ year history</li>
+            <li>1,254 reviews at 4.9★ Google</li>
+            <li>Pasadena + Spring locations</li>
+            <li>Same-day service promise</li>
+          </ul>
+        </div>
+        <div class="col">
+          <h4>Weaknesses</h4>
+          <ul>
+            <li>Generic visual identity</li>
+            <li>Co-founder names appear in brand only</li>
+            <li>Multi-trade focus dilutes HVAC</li>
+            <li>No specific seasonal offer surfaced</li>
+          </ul>
+        </div>
+      </div>
+      <div class="score-row"><span class="label">Search visibility</span><div class="bar"><div class="bar-fill" style="width:80%"></div></div><span class="num">8</span></div>
+      <div class="score-row"><span class="label">Review volume</span><div class="bar"><div class="bar-fill" style="width:90%"></div></div><span class="num">9</span></div>
+      <div class="score-row"><span class="label">Visual design</span><div class="bar"><div class="bar-fill" style="width:70%"></div></div><span class="num">7</span></div>
+      <div class="score-row"><span class="label">Mobile responsive</span><div class="bar"><div class="bar-fill" style="width:80%"></div></div><span class="num">8</span></div>
+      <div class="score-row"><span class="label">Content depth</span><div class="bar"><div class="bar-fill" style="width:80%"></div></div><span class="num">8</span></div>
+      <div class="score-row"><span class="label">Social proof</span><div class="bar"><div class="bar-fill" style="width:90%"></div></div><span class="num">9</span></div>
+      <div class="score-row"><span class="label">CTA strategy</span><div class="bar"><div class="bar-fill" style="width:80%"></div></div><span class="num">8</span></div>
+      <div class="score-row"><span class="label">Page speed</span><div class="bar"><div class="bar-fill" style="width:70%"></div></div><span class="num">7</span></div>
+      <div class="tags">
+        <span class="tag">64 / 80</span>
+        <span class="tag">Heritage-led</span>
+        <span class="tag">Multi-trade</span>
+      </div>
+    </div>
+
+    <!-- Air Tech of Pasadena -->
+    <div class="card">
+      <h3>Air Tech of Pasadena</h3>
+      <div class="site-url"><a href="https://www.airtechofpasadena.com" target="_blank" rel="noopener">airtechofpasadena.com</a></div>
+      <div class="sw-block">
+        <div class="swatches">
+          <div class="swatch" data-hex="#0B2447" style="background:#0B2447"></div>
+          <div class="swatch" data-hex="#19A7CE" style="background:#19A7CE"></div>
+          <div class="swatch" data-hex="#F8B400" style="background:#F8B400"></div>
+        </div>
+      </div>
+      <div class="two-col">
+        <div class="col">
+          <h4>Strengths</h4>
+          <ul>
+            <li>45-year history (legacy: Miles Service)</li>
+            <li>BBB A+ rating displayed</li>
+            <li>Multi-trade: HVAC, plumbing, electrical, generators</li>
+            <li>"Shield of Protection" membership</li>
+            <li>Specific offers: $69 tune-up, $50 off repairs</li>
+          </ul>
+        </div>
+        <div class="col">
+          <h4>Weaknesses</h4>
+          <ul>
+            <li>Bloated nav, 30+ services across 5 categories</li>
+            <li>Mascot characters feel template</li>
+            <li>No founder/owner story</li>
+            <li>Five-location franchise feel</li>
+          </ul>
+        </div>
+      </div>
+      <div class="score-row"><span class="label">Search visibility</span><div class="bar"><div class="bar-fill" style="width:90%"></div></div><span class="num">9</span></div>
+      <div class="score-row"><span class="label">Review volume</span><div class="bar"><div class="bar-fill" style="width:80%"></div></div><span class="num">8</span></div>
+      <div class="score-row"><span class="label">Visual design</span><div class="bar"><div class="bar-fill" style="width:60%"></div></div><span class="num">6</span></div>
+      <div class="score-row"><span class="label">Mobile responsive</span><div class="bar"><div class="bar-fill" style="width:80%"></div></div><span class="num">8</span></div>
+      <div class="score-row"><span class="label">Content depth</span><div class="bar"><div class="bar-fill" style="width:90%"></div></div><span class="num">9</span></div>
+      <div class="score-row"><span class="label">Social proof</span><div class="bar"><div class="bar-fill" style="width:90%"></div></div><span class="num">9</span></div>
+      <div class="score-row"><span class="label">CTA strategy</span><div class="bar"><div class="bar-fill" style="width:80%"></div></div><span class="num">8</span></div>
+      <div class="score-row"><span class="label">Page speed</span><div class="bar"><div class="bar-fill" style="width:60%"></div></div><span class="num">6</span></div>
+      <div class="tags">
+        <span class="tag">63 / 80</span>
+        <span class="tag">Franchise feel</span>
+        <span class="tag">Multi-trade</span>
+      </div>
+    </div>
+
+    <!-- Air Specialist -->
+    <div class="card">
+      <h3>Air Specialist</h3>
+      <div class="site-url"><a href="https://www.airspecialist.com" target="_blank" rel="noopener">airspecialist.com</a></div>
+      <div class="sw-block">
+        <div class="swatches">
+          <div class="swatch" data-hex="#003366" style="background:#003366"></div>
+          <div class="swatch" data-hex="#E63946" style="background:#E63946"></div>
+          <div class="swatch" data-hex="#F1FAEE" style="background:#F1FAEE"></div>
+        </div>
+      </div>
+      <div class="two-col">
+        <div class="col">
+          <h4>Strengths</h4>
+          <ul>
+            <li>Since 1970 (longest heritage in market)</li>
+            <li>Three licenses displayed prominently</li>
+            <li>24/7 promise including holidays</li>
+            <li>11+ community service area</li>
+            <li>Time-bound offers with real expiry dates</li>
+          </ul>
+        </div>
+        <div class="col">
+          <h4>Weaknesses</h4>
+          <ul>
+            <li>Visually dated</li>
+            <li>Stock photography throughout</li>
+            <li>"Schedule Online" CTA feels distant</li>
+            <li>No defined brand colors or fonts</li>
+          </ul>
+        </div>
+      </div>
+      <div class="score-row"><span class="label">Search visibility</span><div class="bar"><div class="bar-fill" style="width:90%"></div></div><span class="num">9</span></div>
+      <div class="score-row"><span class="label">Review volume</span><div class="bar"><div class="bar-fill" style="width:80%"></div></div><span class="num">8</span></div>
+      <div class="score-row"><span class="label">Visual design</span><div class="bar"><div class="bar-fill" style="width:60%"></div></div><span class="num">6</span></div>
+      <div class="score-row"><span class="label">Mobile responsive</span><div class="bar"><div class="bar-fill" style="width:80%"></div></div><span class="num">8</span></div>
+      <div class="score-row"><span class="label">Content depth</span><div class="bar"><div class="bar-fill" style="width:80%"></div></div><span class="num">8</span></div>
+      <div class="score-row"><span class="label">Social proof</span><div class="bar"><div class="bar-fill" style="width:80%"></div></div><span class="num">8</span></div>
+      <div class="score-row"><span class="label">CTA strategy</span><div class="bar"><div class="bar-fill" style="width:70%"></div></div><span class="num">7</span></div>
+      <div class="score-row"><span class="label">Page speed</span><div class="bar"><div class="bar-fill" style="width:60%"></div></div><span class="num">6</span></div>
+      <div class="tags">
+        <span class="tag">60 / 80</span>
+        <span class="tag">Heritage</span>
+        <span class="tag">Multi-trade</span>
+      </div>
+    </div>
+
+    <!-- Allgood -->
+    <div class="card">
+      <h3>Allgood AC &amp; Heating</h3>
+      <div class="site-url"><a href="https://allgood-hvac.com" target="_blank" rel="noopener">allgood-hvac.com</a></div>
+      <div class="sw-block">
+        <div class="swatches">
+          <div class="swatch" data-hex="#1F3A6B" style="background:#1F3A6B"></div>
+          <div class="swatch" data-hex="#F4A100" style="background:#F4A100"></div>
+          <div class="swatch" data-hex="#FFFFFF" style="background:#FFFFFF"></div>
+        </div>
+      </div>
+      <div class="two-col">
+        <div class="col">
+          <h4>Strengths</h4>
+          <ul>
+            <li>Family-owned, 20+ years</li>
+            <li>Pasadena-headquartered</li>
+            <li>Trane + Mitsubishi dealer status</li>
+            <li>Owner David named in reviews</li>
+          </ul>
+        </div>
+        <div class="col">
+          <h4>Weaknesses</h4>
+          <ul>
+            <li>Templated design (Atwill Media)</li>
+            <li>Only 6 visible testimonials</li>
+            <li>No specific seasonal offer</li>
+            <li>Owner mentioned but not visible</li>
+            <li>Thin homepage content</li>
+          </ul>
+        </div>
+      </div>
+      <div class="score-row"><span class="label">Search visibility</span><div class="bar"><div class="bar-fill" style="width:60%"></div></div><span class="num">6</span></div>
+      <div class="score-row"><span class="label">Review volume</span><div class="bar"><div class="bar-fill" style="width:70%"></div></div><span class="num">7</span></div>
+      <div class="score-row"><span class="label">Visual design</span><div class="bar"><div class="bar-fill" style="width:50%"></div></div><span class="num">5</span></div>
+      <div class="score-row"><span class="label">Mobile responsive</span><div class="bar"><div class="bar-fill" style="width:60%"></div></div><span class="num">6</span></div>
+      <div class="score-row"><span class="label">Content depth</span><div class="bar"><div class="bar-fill" style="width:50%"></div></div><span class="num">5</span></div>
+      <div class="score-row"><span class="label">Social proof</span><div class="bar"><div class="bar-fill" style="width:60%"></div></div><span class="num">6</span></div>
+      <div class="score-row"><span class="label">CTA strategy</span><div class="bar"><div class="bar-fill" style="width:60%"></div></div><span class="num">6</span></div>
+      <div class="score-row"><span class="label">Page speed</span><div class="bar"><div class="bar-fill" style="width:70%"></div></div><span class="num">7</span></div>
+      <div class="tags">
+        <span class="tag">48 / 80</span>
+        <span class="tag">Family-owned</span>
+        <span class="tag">Pasadena-local</span>
+      </div>
+    </div>
+  </section>
+
+  <div class="flow-connector"></div>
+
+  <section>
+    <div class="phase-num">02</div>
+    <div class="eyebrow">At a glance</div>
+    <h2>Side-by-side comparison.</h2>
+    <table class="cmp-table">
+      <thead>
+        <tr>
+          <th>Site</th>
+          <th>Founded</th>
+          <th>Heritage signal</th>
+          <th>Reviews</th>
+          <th>Offer</th>
+          <th class="score">Total</th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr class="winner"><td>The Chill Brothers</td><td>2020</td><td>"10,000+ customers"</td><td>2,000+ at 4.7★</td><td>$69 tune-up</td><td class="score">70 / 80</td></tr>
+        <tr><td>Champion and Nash</td><td>~1985</td><td>"40+ years"</td><td>1,254 at 4.9★</td><td>Promotions page</td><td class="score">64 / 80</td></tr>
+        <tr><td>Air Tech of Pasadena</td><td>1980</td><td>"45 years"</td><td>Not stated</td><td>$69 / $50 off</td><td class="score">63 / 80</td></tr>
+        <tr><td>Air Specialist</td><td>1970</td><td>"Since 1970"</td><td>Not stated</td><td>$49 tune-up</td><td class="score">60 / 80</td></tr>
+        <tr><td>Allgood AC &amp; Heating</td><td>~2003</td><td>"20+ years"</td><td>6 visible</td><td>Free estimate</td><td class="score">48 / 80</td></tr>
+      </tbody>
+    </table>
+  </section>
+
+  <div class="flow-connector"></div>
+
+  <section>
+    <div class="phase-num">03</div>
+    <div class="eyebrow">SEO Landscape</div>
+    <h2>Keyword opportunities and gaps.</h2>
+    <p class="lede">Top players already crowd the obvious head terms. The interesting wins are in ZIP-specific phrases, emergency intent, and bilingual search, which competitor sites either ignore or fail to target.</p>
+    <table class="seo-table">
+      <thead>
+        <tr><th>Keyword</th><th>Difficulty</th><th>Opportunity</th></tr>
+      </thead>
+      <tbody>
+        <tr><td>pasadena tx hvac</td><td>Medium</td><td>Crowded, but defensible with strong local schema</td></tr>
+        <tr><td>ac repair pasadena tx</td><td>Medium</td><td>Highest commercial intent. Worth targeting.</td></tr>
+        <tr><td>hvac contractor pasadena</td><td>Low–Medium</td><td>Easier than "ac repair"</td></tr>
+        <tr><td>emergency ac repair pasadena</td><td>Low</td><td class="open">Open lane</td></tr>
+        <tr><td>hvac pasadena tx 77503</td><td>Low</td><td class="open">ZIP-specific easy win</td></tr>
+        <tr><td>ac installation pasadena tx</td><td>Medium</td><td>High-ticket conversion</td></tr>
+        <tr><td>se habla español hvac pasadena</td><td>Very Low</td><td class="open">Bilingual opportunity. No competitor targets this.</td></tr>
+        <tr><td>ac repair near me</td><td>High</td><td>Maps stack play, not page-1 organic</td></tr>
+      </tbody>
+    </table>
+  </section>
+
+  <div class="flow-connector"></div>
+
+  <section>
+    <div class="phase-num">04</div>
+    <div class="eyebrow">Patterns of the top 10%</div>
+    <h2>Five things every winning site does.</h2>
+
+    <div class="pattern">
+      <div class="num">01</div>
+      <div class="body">
+        <h4>Lead with the year count.</h4>
+        <p>"Since 1970." "Over 40 years." "Trusted for 20+ years." A specific year anchors trust before the visitor reads a single review. The bottom half of the market either omits the date or hides it on an About page.</p>
+        <p class="muted"><strong>For Thermal Service:</strong> "Trusted on Preston Ave since 2000." Pin a specific year. The 25-year-customer reviews prove it.</p>
+      </div>
+    </div>
+
+    <div class="pattern">
+      <div class="num">02</div>
+      <div class="body">
+        <h4>Display the license number.</h4>
+        <p>Every top site displays its TACLB / TACLA / TECL number in the footer or About section. It's the trade equivalent of a doctor's degree on the wall. Low-scoring sites bury it.</p>
+        <p class="muted"><strong>For Thermal Service:</strong> Surface <strong>TACLB19191E</strong> in the footer and on the About panel.</p>
+      </div>
+    </div>
+
+    <div class="pattern">
+      <div class="num">03</div>
+      <div class="body">
+        <h4>Run a specific dollar offer with an expiration date.</h4>
+        <p>$49 tune-up. $69 maintenance. $50 off repairs. The dollar figure plus a real expiry makes the page feel like commerce, not marketing copy. Air Specialist's offers literally read "Expires 05/31/2026."</p>
+        <p class="muted"><strong>For Thermal Service:</strong> A seasonal AC tune-up at $79, expiring August 31. Refresh quarterly.</p>
+      </div>
+    </div>
+
+    <div class="pattern">
+      <div class="num">04</div>
+      <div class="body">
+        <h4>Brand-partner badges.</h4>
+        <p>"Trane Dealer." "Lennox Premier." "Mitsubishi Diamond." Third-party trust signals customers Google before approving a $7,000 system install.</p>
+        <p class="muted"><strong>For Thermal Service:</strong> Surface the equipment lines Ismael installs most as a dedicated "Equipment We Install" strip.</p>
+      </div>
+    </div>
+
+    <div class="pattern">
+      <div class="num">05</div>
+      <div class="body">
+        <h4>Review count as a specific number.</h4>
+        <p>"1,254 reviews." "2,000+ customers." Specificity is itself the proof.</p>
+        <p class="muted"><strong>For Thermal Service:</strong> Lead with "5.0★ / 24 Google reviews / 100% five-star." A perfect rating is a story competitors can't match.</p>
+      </div>
+    </div>
+  </section>
+
+  <div class="flow-connector"></div>
+
+  <section>
+    <div class="phase-num">05</div>
+    <div class="eyebrow">Open Lanes</div>
+    <h2>What the top sites <em>miss.</em></h2>
+    <p class="lede">Three structural gaps appear in all five competitor sites. Each is a direct opening for Thermal Service.</p>
+
+    <div class="card">
+      <h3>A. No bilingual presence.</h3>
+      <p>Pasadena, TX is 67% Hispanic. Not one of the five competitor sites offers a Spanish toggle, Spanish testimonials, or a "Se habla español" line. Owner Ismael Vilchis is presumed bilingual. A clean EN / ES toggle and a bilingual receptionist promise would be unique in the entire local market.</p>
+    </div>
+
+    <div class="card">
+      <h3>B. Generic blue-corporate visual identity.</h3>
+      <p>All five sites lean on navy + white + a single accent, sans-serif type, and templated technician photography. A premium, editorial design with serif headings, warm paper tones, and copper accents would stand out in Google Image search alone.</p>
+    </div>
+
+    <div class="card">
+      <h3>C. No real owner voice.</h3>
+      <p>Allgood mentions "David." Air Tech mentions a manager named "Daniel." Nobody actually puts the owner on the homepage with a portrait and a paragraph. Thermal Service has the asset (Ismael, the literal protagonist of every five-star review) that competitors structurally cannot match.</p>
+    </div>
+  </section>
+
+  <div class="flow-connector"></div>
+
+  <section>
+    <div class="phase-num">06</div>
+    <div class="eyebrow">Recommended Direction</div>
+    <h2>How the Thermal Service site should be built.</h2>
+
+    <div class="dir">
+      <h4>Color</h4>
+      <p>Deep midnight steel (<code>#0d2a35</code>) as primary. Muted teal (<code>#1b4d57</code>) for sections. Warm copper (<code>#d4862b</code>) for accents: the "thermal" / heat half of the name. Cream (<code>#f5f1e9</code>) for warm negative space. This palette is the only one in the local market that does not lead with cliché HVAC blue.</p>
+    </div>
+    <div class="dir">
+      <h4>Typography</h4>
+      <p>Fraunces variable serif for headings. Inter for body. The serif communicates 25-year heritage without feeling dated; the body type stays clean and credible.</p>
+    </div>
+    <div class="dir">
+      <h4>Hero</h4>
+      <p>Trusted on Preston Ave since 2000. Real owner portrait. License visible. "Call Ismael" CTA paired with a "Request a Visit" form.</p>
+    </div>
+    <div class="dir">
+      <h4>Reviews</h4>
+      <p>Verbatim customer quotes with first name and years-as-customer ("Rene G., customer since 2001"). Specific years beat generic stars.</p>
+    </div>
+    <div class="dir">
+      <h4>Offer</h4>
+      <p>One seasonal tune-up at $79, expiry date inline. Refresh quarterly to keep the page feeling alive.</p>
+    </div>
+    <div class="dir">
+      <h4>Bilingual</h4>
+      <p>EN / ES toggle in the nav. "Se habla español" line in the contact section. Owner name surfaces trust automatically in both languages.</p>
+    </div>
+    <div class="dir">
+      <h4>Animation</h4>
+      <p>Scroll-triggered reveals, parallax on a single 3D hero element (placeholder slot reserved), restrained micro-interactions. No carousels, no auto-play video.</p>
+    </div>
+  </section>
+
+  <footer class="report-footer">
+    Thermal Service · Confidential Competitive Analysis · May 2026
+    <div class="credit">
+      Created by <a href="https://www.chatbotboy.ai/" target="_blank" rel="noopener">Chatbot Boy AI</a>
+    </div>
+  </footer>
+</div>
+
+</body>
+</html>

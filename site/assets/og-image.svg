@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 630" width="1200" height="630">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#0d2a35"/>
+      <stop offset="100%" stop-color="#08161d"/>
+    </linearGradient>
+    <radialGradient id="glow" cx="80%" cy="0%" r="70%">
+      <stop offset="0%" stop-color="#d4862b" stop-opacity="0.22"/>
+      <stop offset="100%" stop-color="#d4862b" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+  <rect width="1200" height="630" fill="url(#bg)"/>
+  <rect width="1200" height="630" fill="url(#glow)"/>
+
+  <!-- mono mark -->
+  <rect x="80" y="80" width="80" height="80" rx="14" fill="#d4862b"/>
+  <text x="120" y="138" text-anchor="middle" font-family="Georgia, serif" font-size="54" fill="#0d2a35" font-weight="500">T</text>
+
+  <!-- wordmark -->
+  <text x="180" y="120" font-family="Georgia, serif" font-size="38" fill="#f5f1e9" font-weight="500">Thermal Service</text>
+  <text x="180" y="148" font-family="Inter, sans-serif" font-size="14" fill="#d4862b" letter-spacing="3">PASADENA · SINCE 2000</text>
+
+  <!-- headline -->
+  <text x="80" y="340" font-family="Georgia, serif" font-size="76" fill="#f5f1e9" font-weight="400">Pasadena’s HVAC company</text>
+  <text x="80" y="420" font-family="Georgia, serif" font-size="76" fill="#f5f1e9" font-weight="400">for </text>
+  <text x="195" y="420" font-family="Georgia, serif" font-size="76" fill="#d4862b" font-style="italic" font-weight="400">twenty-five years.</text>
+
+  <!-- bottom strip -->
+  <line x1="80" y1="510" x2="1120" y2="510" stroke="#d4862b" stroke-opacity="0.3"/>
+  <text x="80" y="560" font-family="Inter, sans-serif" font-size="18" fill="#f5f1e9">2707 Preston Ave · Pasadena, TX</text>
+  <text x="80" y="585" font-family="Inter, sans-serif" font-size="14" fill="#d4862b" letter-spacing="2">LICENSE TACLB19191E · 5.0★ ON GOOGLE</text>
+
+  <text x="1120" y="560" text-anchor="end" font-family="Inter, sans-serif" font-size="24" fill="#f5f1e9" font-weight="600">(281) 991-0577</text>
+  <text x="1120" y="585" text-anchor="end" font-family="Inter, sans-serif" font-size="14" fill="#d4862b" letter-spacing="2">SE HABLA ESPAÑOL</text>
+</svg>

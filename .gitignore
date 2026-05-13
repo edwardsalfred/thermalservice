@@ -1,0 +1,29 @@
+# Playwright + test artifacts
+.playwright-mcp/
+*.png.tmp
+hero-with-thermostat.png
+final-desktop-hero.png
+final-desktop-full.png
+final-mobile-hero.png
+final-mobile-drawer.png
+desktop-hero.png
+
+# OS
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Editors
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# Node (if any tooling added later)
+node_modules/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+.env
+.env.local
